@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Ali Khan",
+    "rollNo": "STU-001",
+    "image": "https://randomuser.me/api/portraits/men/1.jpg",
+    "courses": ["Mathematics", "Physics", "Computer Science"]
+  },
+  {
+    "id": 2,
+    "name": "Sara Ahmed",
+    "rollNo": "STU-002",
+    "image": "https://randomuser.me/api/portraits/women/2.jpg",
+    "courses": ["English", "Biology", "Chemistry"]
+  },
+  {
+    "id": 3,
+    "name": "Hassan Ali",
+    "rollNo": "STU-003",
+    "image": "https://randomuser.me/api/portraits/men/3.jpg",
+    "courses": ["History", "Economics", "Statistics"]
+  },
+  {
+    "id": 4,
+    "name": "Ayesha Noor",
+    "rollNo": "STU-004",
+    "image": "https://randomuser.me/api/portraits/women/4.jpg",
+    "courses": ["Computer Science", "Artificial Intelligence", "Data Science"]
+  },
+  {
+    "id": 5,
+    "name": "Bilal Ahmad",
+    "rollNo": "STU-005",
+    "image": "https://randomuser.me/api/portraits/men/5.jpg",
+    "courses": ["Mathematics", "Statistics", "Physics"]
+  },
+  {
+    "id": 6,
+    "name": "Maryam Fatima",
+    "rollNo": "STU-006",
+    "image": "https://randomuser.me/api/portraits/women/6.jpg",
+    "courses": ["Psychology", "English", "Sociology"]
+  },
+  {
+    "id": 7,
+    "name": "Zain Ali",
+    "rollNo": "STU-007",
+    "image": "https://randomuser.me/api/portraits/men/7.jpg",
+    "courses": ["Economics", "Business Studies", "Accounting"]
+  },
+  {
+    "id": 8,
+    "name": "Fatima Zahra",
+    "rollNo": "STU-008",
+    "image": "https://randomuser.me/api/portraits/women/8.jpg",
+    "courses": ["Biology", "Chemistry", "Physics"]
+  },
+  {
+    "id": 9,
+    "name": "Umar Farooq",
+    "rollNo": "STU-009",
+    "image": "https://randomuser.me/api/portraits/men/9.jpg",
+    "courses": ["Computer Networks", "Database Systems", "Operating Systems"]
+  },
+  {
+    "id": 10,
+    "name": "Hina Aslam",
+    "rollNo": "STU-010",
+    "image": "https://randomuser.me/api/portraits/women/10.jpg",
+    "courses": ["Fine Arts", "Literature", "History"]
+  },
+  {
+    "id": 11,
+    "name": "Salman Khan",
+    "rollNo": "STU-011",
+    "image": "https://randomuser.me/api/portraits/men/11.jpg",
+    "courses": ["Machine Learning", "Artificial Intelligence", "Mathematics"]
+  },
+  {
+    "id": 12,
+    "name": "Amina Ali",
+    "rollNo": "STU-012",
+    "image": "https://randomuser.me/api/portraits/women/12.jpg",
+    "courses": ["Education", "Psychology", "Philosophy"]
+  },
+  {
+    "id": 13,
+    "name": "Kamran Iqbal",
+    "rollNo": "STU-013",
+    "image": "https://randomuser.me/api/portraits/men/13.jpg",
+    "courses": ["Statistics", "Mathematics", "Economics"]
+  },
+  {
+    "id": 14,
+    "name": "Sana Shah",
+    "rollNo": "STU-014",
+    "image": "https://randomuser.me/api/portraits/women/14.jpg",
+    "courses": ["Political Science", "History", "Geography"]
+  },
+  {
+    "id": 15,
+    "name": "Ahmed Raza",
+    "rollNo": "STU-015",
+    "image": "https://randomuser.me/api/portraits/men/15.jpg",
+    "courses": ["Computer Graphics", "Web Development", "UI/UX Design"]
+  },
+  {
+    "id": 16,
+    "name": "Noor Jahan",
+    "rollNo": "STU-016",
+    "image": "https://randomuser.me/api/portraits/women/16.jpg",
+    "courses": ["Music", "Fine Arts", "Drama"]
+  },
+  {
+    "id": 17,
+    "name": "Imran Khan",
+    "rollNo": "STU-017",
+    "image": "https://randomuser.me/api/portraits/men/17.jpg",
+    "courses": ["Business Administration", "Economics", "Finance"]
+  },
+  {
+    "id": 18,
+    "name": "Maha Yousaf",
+    "rollNo": "STU-018",
+    "image": "https://randomuser.me/api/portraits/women/18.jpg",
+    "courses": ["Biotechnology", "Genetics", "Biochemistry"]
+  },
+  {
+    "id": 19,
+    "name": "Tariq Aziz",
+    "rollNo": "STU-019",
+    "image": "https://randomuser.me/api/portraits/men/19.jpg",
+    "courses": ["Philosophy", "Literature", "Psychology"]
+  },
+  {
+    "id": 20,
+    "name": "Zoya Khalid",
+    "rollNo": "STU-020",
+    "image": "https://randomuser.me/api/portraits/women/20.jpg",
+    "courses": ["Nursing", "Biology", "Health Sciences"]
+  }
+]

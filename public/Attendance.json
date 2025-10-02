@@ -1,0 +1,102 @@
+[
+  {
+    "studentId": 1,
+    "rollNo": "101",
+    "name": "Ali Khan",
+    "attendance": [
+      { "course": "Mathematics", "present": 14, "total": 16 },
+      { "course": "Physics", "present": 12, "total": 16 },
+      { "course": "Computer Science", "present": 15, "total": 16 }
+    ]
+  },
+  {
+    "studentId": 2,
+    "rollNo": "102",
+    "name": "Sara Ahmed",
+    "attendance": [
+      { "course": "Mathematics", "present": 16, "total": 16 },
+      { "course": "Physics", "present": 14, "total": 16 },
+      { "course": "English", "present": 13, "total": 16 }
+    ]
+  },
+  {
+    "studentId": 3,
+    "rollNo": "103",
+    "name": "Kamran Malik",
+    "attendance": [
+      { "course": "Biology", "present": 13, "total": 16 },
+      { "course": "Chemistry", "present": 15, "total": 16 },
+      { "course": "Computer Science", "present": 16, "total": 16 }
+    ]
+  },
+  {
+    "studentId": 4,
+    "rollNo": "104",
+    "name": "Nadia Sheikh",
+    "attendance": [
+      { "course": "Mathematics", "present": 10, "total": 16 },
+      { "course": "Physics", "present": 12, "total": 16 },
+      { "course": "Biology", "present": 11, "total": 16 }
+    ]
+  },
+  {
+    "studentId": 5,
+    "rollNo": "105",
+    "name": "Bilal Qureshi",
+    "attendance": [
+      { "course": "Chemistry", "present": 13, "total": 16 },
+      { "course": "English", "present": 15, "total": 16 },
+      { "course": "Physics", "present": 14, "total": 16 }
+    ]
+  },
+  {
+    "studentId": 6,
+    "rollNo": "106",
+    "name": "Ayesha Noor",
+    "attendance": [
+      { "course": "Mathematics", "present": 16, "total": 16 },
+      { "course": "Computer Science", "present": 15, "total": 16 },
+      { "course": "Biology", "present": 14, "total": 16 }
+    ]
+  },
+  {
+    "studentId": 7,
+    "rollNo": "107",
+    "name": "Omar Farooq",
+    "attendance": [
+      { "course": "English", "present": 12, "total": 16 },
+      { "course": "Physics", "present": 11, "total": 16 },
+      { "course": "Chemistry", "present": 13, "total": 16 }
+    ]
+  },
+  {
+    "studentId": 8,
+    "rollNo": "108",
+    "name": "Hina Ali",
+    "attendance": [
+      { "course": "Mathematics", "present": 14, "total": 16 },
+      { "course": "English", "present": 15, "total": 16 },
+      { "course": "Computer Science", "present": 13, "total": 16 }
+    ]
+  },
+  {
+    "studentId": 9,
+    "rollNo": "109",
+    "name": "Tariq Mehmood",
+    "attendance": [
+      { "course": "Biology", "present": 16, "total": 16 },
+      { "course": "Chemistry", "present": 12, "total": 16 },
+      { "course": "Physics", "present": 14, "total": 16 }
+    ]
+  },
+  {
+    "studentId": 10,
+    "rollNo": "110",
+    "name": "Sadia Khan",
+    "attendance": [
+      { "course": "English", "present": 14, "total": 16 },
+      { "course": "Mathematics", "present": 13, "total": 16 },
+      { "course": "Computer Science", "present": 16, "total": 16 }
+    ]
+  }
+]

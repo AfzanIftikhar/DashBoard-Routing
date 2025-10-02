@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "title": "Mathematics",
+    "code": "MATH101",
+    "description": "Covers algebra, calculus, trigonometry, and problem-solving techniques.",
+    "instructor": "Dr. Ali Khan",
+    "credits": 3,
+    "duration": "16 weeks",
+    "schedule": "Mon & Wed, 10:00 AM - 11:30 AM",
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "id": 2,
+    "title": "Physics",
+    "code": "PHY201",
+    "description": "Covers mechanics, electricity, magnetism, optics, and thermodynamics.",
+    "instructor": "Dr. Sara Ahmed",
+    "credits": 4,
+    "duration": "16 weeks",
+    "schedule": "Tue & Thu, 9:00 AM - 10:30 AM",
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "id": 3,
+    "title": "Computer Science",
+    "code": "CS101",
+    "description": "Introduction to programming (JavaScript), algorithms, and data structures.",
+    "instructor": "Prof. Kamran Malik",
+    "credits": 3,
+    "duration": "16 weeks",
+    "schedule": "Mon & Fri, 11:00 AM - 12:30 PM",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "id": 4,
+    "title": "English",
+    "code": "ENG102",
+    "description": "Focuses on grammar, academic writing, and communication skills.",
+    "instructor": "Ms. Nadia Sheikh",
+    "credits": 2,
+    "duration": "12 weeks",
+    "schedule": "Wed & Fri, 2:00 PM - 3:30 PM",
+    "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "id": 5,
+    "title": "Biology",
+    "code": "BIO110",
+    "description": "Covers cell biology, genetics, ecology, and human anatomy.",
+    "instructor": "Dr. Ayesha Noor",
+    "credits": 3,
+    "duration": "16 weeks",
+    "schedule": "Tue & Thu, 12:00 PM - 1:30 PM",
+    "image": "https://www.science.edu/acellus/wp-content/uploads/2016/12/Biology-Gen-Honors.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Chemistry",
+    "code": "CHEM120",
+    "description": "Organic, inorganic, and physical chemistry concepts with lab work.",
+    "instructor": "Dr. Bilal Qureshi",
+    "credits": 4,
+    "duration": "16 weeks",
+    "schedule": "Mon & Thu, 3:00 PM - 4:30 PM",
+    "image": "https://www.thoughtco.com/thmb/6MsMmUK27akFhb8i89kj95J5iko=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-545286316-433dd345105e4c6ebe4cdd8d2317fdaa.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Statistics",
+    "code": "STAT101",
+    "description": "Introduction to probability, descriptive statistics, and inferential statistics.",
+    "instructor": "Prof. Kamran Iqbal",
+    "credits": 3,
+    "duration": "16 weeks",
+    "schedule": "Mon & Wed, 1:00 PM - 2:30 PM",
+    "image": "https://cdn.britannica.com/31/4431-004-B067AEDE/bar-graph-individuals-status.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Economics",
+    "code": "ECO101",
+    "description": "Fundamentals of microeconomics and macroeconomics.",
+    "instructor": "Dr. Hassan Ali",
+    "credits": 3,
+    "duration": "16 weeks",
+    "schedule": "Tue & Thu, 2:00 PM - 3:30 PM",
+    "image": "https://www.investopedia.com/thmb/NhnAQzNqF2HrcKDmNZprh3JCk04=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/economics-source-b80e91b606bd4729815840bad4ff3ecd.png"
+  },
+  {
+    "id": 9,
+    "title": "History",
+    "code": "HIS101",
+    "description": "World history from ancient to modern times.",
+    "instructor": "Ms. Sana Shah",
+    "credits": 2,
+    "duration": "12 weeks",
+    "schedule": "Wed & Fri, 10:00 AM - 11:30 AM",
+    "image": "https://www.investopedia.com/thmb/NhnAQzNqF2HrcKDmNZprh3JCk04=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/economics-source-b80e91b606bd4729815840bad4ff3ecd.png"
+  },
+  {
+    "id": 10,
+    "title": "Business Studies",
+    "code": "BUS101",
+    "description": "Basics of business administration, marketing, and management.",
+    "instructor": "Dr. Umar Farooq",
+    "credits": 3,
+    "duration": "16 weeks",
+    "schedule": "Mon & Fri, 3:00 PM - 4:30 PM",
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500&auto=format&fit=crop&q=60"
+  }
+]

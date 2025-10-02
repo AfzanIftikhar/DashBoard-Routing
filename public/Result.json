@@ -1,0 +1,132 @@
+[
+  {
+    "studentId": "S101",
+    "name": "Ali Khan",
+    "rollNo": "21-CS-01",
+    "semester": "Fall 2024",
+    "results": [
+      { "course": "Mathematics", "marksObtained": 85, "totalMarks": 100, "grade": "A", "gpa": 3.7, "status": "Pass" },
+      { "course": "Computer Science", "marksObtained": 78, "totalMarks": 100, "grade": "B+", "gpa": 3.3, "status": "Pass" },
+      { "course": "English", "marksObtained": 90, "totalMarks": 100, "grade": "A+", "gpa": 4.0, "status": "Pass" }
+    ],
+    "cgpa": 3.6,
+    "overallStatus": "Promoted"
+  },
+  {
+    "studentId": "S102",
+    "name": "Sara Ahmed",
+    "rollNo": "21-CS-02",
+    "semester": "Fall 2024",
+    "results": [
+      { "course": "Physics", "marksObtained": 92, "totalMarks": 100, "grade": "A+", "gpa": 4.0, "status": "Pass" },
+      { "course": "Chemistry", "marksObtained": 74, "totalMarks": 100, "grade": "B", "gpa": 3.0, "status": "Pass" },
+      { "course": "Mathematics", "marksObtained": 88, "totalMarks": 100, "grade": "A", "gpa": 3.8, "status": "Pass" }
+    ],
+    "cgpa": 3.7,
+    "overallStatus": "Promoted"
+  },
+  {
+    "studentId": "S103",
+    "name": "Hamza Iqbal",
+    "rollNo": "21-CS-03",
+    "semester": "Fall 2024",
+    "results": [
+      { "course": "Programming", "marksObtained": 60, "totalMarks": 100, "grade": "C", "gpa": 2.3, "status": "Pass" },
+      { "course": "Data Structures", "marksObtained": 72, "totalMarks": 100, "grade": "B", "gpa": 3.0, "status": "Pass" },
+      { "course": "Networks", "marksObtained": 55, "totalMarks": 100, "grade": "D", "gpa": 2.0, "status": "Pass" }
+    ],
+    "cgpa": 2.5,
+    "overallStatus": "Promoted with Condition"
+  },
+  {
+    "studentId": "S104",
+    "name": "Ayesha Noor",
+    "rollNo": "21-CS-04",
+    "semester": "Fall 2024",
+    "results": [
+      { "course": "Database Systems", "marksObtained": 95, "totalMarks": 100, "grade": "A+", "gpa": 4.0, "status": "Pass" },
+      { "course": "Software Engineering", "marksObtained": 89, "totalMarks": 100, "grade": "A", "gpa": 3.8, "status": "Pass" },
+      { "course": "AI Basics", "marksObtained": 84, "totalMarks": 100, "grade": "A", "gpa": 3.7, "status": "Pass" }
+    ],
+    "cgpa": 3.9,
+    "overallStatus": "Promoted"
+  },
+  {
+    "studentId": "S105",
+    "name": "Bilal Khan",
+    "rollNo": "21-CS-05",
+    "semester": "Fall 2024",
+    "results": [
+      { "course": "Operating Systems", "marksObtained": 50, "totalMarks": 100, "grade": "D", "gpa": 2.0, "status": "Pass" },
+      { "course": "Computer Architecture", "marksObtained": 65, "totalMarks": 100, "grade": "C+", "gpa": 2.5, "status": "Pass" },
+      { "course": "Mathematics", "marksObtained": 40, "totalMarks": 100, "grade": "F", "gpa": 0.0, "status": "Fail" }
+    ],
+    "cgpa": 1.5,
+    "overallStatus": "Repeat Required"
+  },
+  {
+    "studentId": "S106",
+    "name": "Zara Fatima",
+    "rollNo": "21-CS-06",
+    "semester": "Fall 2024",
+    "results": [
+      { "course": "English", "marksObtained": 89, "totalMarks": 100, "grade": "A", "gpa": 3.8, "status": "Pass" },
+      { "course": "Statistics", "marksObtained": 92, "totalMarks": 100, "grade": "A+", "gpa": 4.0, "status": "Pass" },
+      { "course": "Programming", "marksObtained": 95, "totalMarks": 100, "grade": "A+", "gpa": 4.0, "status": "Pass" }
+    ],
+    "cgpa": 3.9,
+    "overallStatus": "Promoted"
+  },
+  {
+    "studentId": "S107",
+    "name": "Usman Ali",
+    "rollNo": "21-CS-07",
+    "semester": "Fall 2024",
+    "results": [
+      { "course": "Mathematics", "marksObtained": 55, "totalMarks": 100, "grade": "D", "gpa": 2.0, "status": "Pass" },
+      { "course": "Physics", "marksObtained": 60, "totalMarks": 100, "grade": "C", "gpa": 2.3, "status": "Pass" },
+      { "course": "Computer Science", "marksObtained": 58, "totalMarks": 100, "grade": "D+", "gpa": 2.0, "status": "Pass" }
+    ],
+    "cgpa": 2.1,
+    "overallStatus": "Promoted with Condition"
+  },
+  {
+    "studentId": "S108",
+    "name": "Maryam Tariq",
+    "rollNo": "21-CS-08",
+    "semester": "Fall 2024",
+    "results": [
+      { "course": "AI Basics", "marksObtained": 98, "totalMarks": 100, "grade": "A+", "gpa": 4.0, "status": "Pass" },
+      { "course": "Data Science", "marksObtained": 96, "totalMarks": 100, "grade": "A+", "gpa": 4.0, "status": "Pass" },
+      { "course": "ML Basics", "marksObtained": 94, "totalMarks": 100, "grade": "A+", "gpa": 4.0, "status": "Pass" }
+    ],
+    "cgpa": 4.0,
+    "overallStatus": "Promoted"
+  },
+  {
+    "studentId": "S109",
+    "name": "Omar Siddiqui",
+    "rollNo": "21-CS-09",
+    "semester": "Fall 2024",
+    "results": [
+      { "course": "Programming", "marksObtained": 45, "totalMarks": 100, "grade": "F", "gpa": 0.0, "status": "Fail" },
+      { "course": "Mathematics", "marksObtained": 52, "totalMarks": 100, "grade": "D", "gpa": 2.0, "status": "Pass" },
+      { "course": "English", "marksObtained": 60, "totalMarks": 100, "grade": "C", "gpa": 2.3, "status": "Pass" }
+    ],
+    "cgpa": 1.5,
+    "overallStatus": "Repeat Required"
+  },
+  {
+    "studentId": "S110",
+    "name": "Fatima Javed",
+    "rollNo": "21-CS-10",
+    "semester": "Fall 2024",
+    "results": [
+      { "course": "Data Structures", "marksObtained": 81, "totalMarks": 100, "grade": "A", "gpa": 3.7, "status": "Pass" },
+      { "course": "Database Systems", "marksObtained": 86, "totalMarks": 100, "grade": "A", "gpa": 3.8, "status": "Pass" },
+      { "course": "AI Basics", "marksObtained": 78, "totalMarks": 100, "grade": "B+", "gpa": 3.3, "status": "Pass" }
+    ],
+    "cgpa": 3.6,
+    "overallStatus": "Promoted"
+  }
+]
